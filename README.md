@@ -20,18 +20,18 @@ IonQuant is a fast and comprehensive tool for MS1 precursor intensity-based quan
 
 ## System requirements
 1. Java 11+.
-2. `ext` folder from [the latest MSFragger](https://msfragger-upgrader.nesvilab.org/upgrader/).
+2. `ext` folder from [the latest MSFragger](https://fragpipe.info/msfragger/).
 3. The latest FragPipe from [here](https://github.com/Nesvilab/FragPipe/releases/latest) (optional).
 
 **Note:** Bruker's native library needs [Visual C++ Redistributable for Visual Studio 2017](https://aka.ms/vs/16/release/VC_redist.x64.exe) in Windows. If you see an error saying cannot find Bruker native library, please try to install the Visual C++ redistibutable.
 
 ## License
-IonQuant is available freely for __academic research__, __non-commercial__ or __educational__ purposes under [academic license](https://msfragger-upgrader.nesvilab.org/ionquant/LICENSE-ACADEMIC.pdf).
+IonQuant is available freely for __academic research__, __non-commercial__ or __educational__ purposes under [academic license](https://fragpipe.info/ionquant/LICENSE-ACADEMIC.pdf).
 
 Other uses require a __commercial__ license that can be obtained by visiting [Fragmatics](https://www.fragmatics.com) or emailing at info@fragmatics.com.
 
 ## Download
-Academic users can downloaded IonQuant from [here](https://msfragger-upgrader.nesvilab.org/ionquant/). Comercial users must contact Fragmatics to obtain the executable of the program. 
+Academic users can downloaded IonQuant from [here](https://fragpipe.info/ionquant/). Comercial users must contact Fragmatics to obtain the executable of the program. 
 
 ## Changelog
 Changelog can be found from [here](https://github.com/Nesvilab/IonQuant/blob/master/CHANGELOG.md).
@@ -41,7 +41,7 @@ Changelog can be found from [here](https://github.com/Nesvilab/IonQuant/blob/mas
 2. Follow the [tutorial](https://fragpipe.nesvilab.org/docs/tutorial_lfq.html) (recommended).
 
 ### Users can also run IonQuant standalone in command line interface
-1. Download the standalone zip file from [here](https://msfragger-upgrader.nesvilab.org/ionquant/).
+1. Download the standalone zip file from [here](https://fragpipe.info/ionquant/).
 2. Run `java -jar IonQuant.jar` to print the help document.
 
 ```shell
